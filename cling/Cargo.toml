@@ -36,7 +36,7 @@ filetime = { version = "0.2.22" }
 # For examples
 rand = { version = "0.10" }
 rustyline = { version = "17.0.1" }
-colored = { version = "3.0" }
+colored = { package = "tinto", version = "0.1" }
 # Use clap with default features in tests
 clap = { version = "4.3.21", default-features = true, features = ["derive"] }
 # For testing collecting external types
